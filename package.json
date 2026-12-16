@@ -1,0 +1,54 @@
+{
+  "name": "aisongchecker-mcp",
+  "version": "1.0.0",
+  "mcpName": "com.aisongchecker/aisongchecker-mcp",
+  "description": "Free, zero-API-key, zero-dependency, read-only MCP server for local audio header/metadata inspection (WAV/MP3/FLAC/OGG), distributor AI music policy audits (DistroKid, TuneCore, Spotify, Apple Music, YouTube Content ID, CD Baby), and pre-release AI audio verification checklists.",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "aisongchecker-mcp": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "audio",
+    "music",
+    "ai-music-detection",
+    "distrokid",
+    "tunecore",
+    "spotify",
+    "youtube-content-id",
+    "suno",
+    "udio",
+    "metadata",
+    "wav",
+    "mp3",
+    "flac",
+    "ogg",
+    "aisongchecker"
+  ],
+  "homepage": "https://aisongchecker.me",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/northbeam-dev/aisongchecker-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/northbeam-dev/aisongchecker-mcp/issues"
+  },
+  "author": "AI Song Checker (https://aisongchecker.me)",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js",
+    "test:e2e": "node scripts/e2e-stdio.js"
+  }
+}

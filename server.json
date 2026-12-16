@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.aisongchecker/aisongchecker-mcp",
+  "title": "AI Song Checker Audio Metadata & Policy MCP",
+  "description": "Free, zero-API-key, read-only MCP server for local WAV/MP3/FLAC/OGG release metadata inspection, streaming distributor AI policy audits, and pre-release audio verification checklists.",
+  "version": "1.0.0",
+  "websiteUrl": "https://aisongchecker.me",
+  "repository": {
+    "url": "https://github.com/northbeam-dev/aisongchecker-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "aisongchecker-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
