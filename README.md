@@ -4,6 +4,8 @@
 [![Node.js >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-339933.svg)](https://nodejs.org/)
 [![MCP](https://img.shields.io/badge/MCP-stdio-black.svg)](https://modelcontextprotocol.io/)
 
+[![aisongchecker-mcp MCP server](https://glama.ai/mcp/servers/northbeam-dev/aisongchecker-mcp/badges/card.svg)](https://glama.ai/mcp/servers/northbeam-dev/aisongchecker-mcp)
+
 A lightweight, **free, zero-API-key, zero-dependency, read-only** [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for musicians, beat buyers, record label A&R teams, and audio producers preparing tracks for streaming distribution.
 
 Built and maintained by [AI Song Checker](https://aisongchecker.me).
@@ -121,6 +123,10 @@ npm run test:e2e
 - Suno AI Detector: [https://aisongchecker.me/suno-ai-detector](https://aisongchecker.me/suno-ai-detector)
 - Spotify AI Song Checker: [https://aisongchecker.me/spotify-ai-song-checker](https://aisongchecker.me/spotify-ai-song-checker)
 - Batch AI Music Detector: [https://aisongchecker.me/batch-ai-music-detector](https://aisongchecker.me/batch-ai-music-detector)
+
+## Glama Directory Listing
+
+Browse tools, inspect the Glama quality score, or test this server online with [MCP Inspector](https://glama.ai/mcp/inspector) on the [aisongchecker-mcp Glama server page](https://glama.ai/mcp/servers/northbeam-dev/aisongchecker-mcp).
 
 ## License
 
