@@ -1,5 +1,7 @@
 # AI Song Checker MCP Server (`aisongchecker-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-northbeam-dev-aisongchecker-mcp-dec3600f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-northbeam-dev-aisongchecker-mcp-dec3600f)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node.js >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-339933.svg)](https://nodejs.org/)
 [![MCP](https://img.shields.io/badge/MCP-stdio-black.svg)](https://modelcontextprotocol.io/)
